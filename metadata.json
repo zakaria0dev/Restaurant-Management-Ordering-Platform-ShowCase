@@ -1,6 +1,0 @@
-{
-  "name": "Sizzle & Snap",
-  "description": "A modern, highly polished, self-ordering self-checkout system with Customer, Cashier, Kitchen, and Admin interfaces.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
