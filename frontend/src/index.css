@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;700;900&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Vibrant Custom Palette Colors */
+  --color-primary: #dc2626;               /* Radiant Vibrant Red */
+  --color-primary-container: #facc15;     /* Playful Vibrant Yellow */
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #0f172a;   /* Heavy Slate Body Text */
+  --color-primary-fixed: #fef08a;         /* Soft Yellow */
+  --color-primary-fixed-dim: #eab308;     /* Warm Amber */
+
+  --color-secondary: #475569;             /* Elegant Cool Slate Graphic */
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #f1f5f9;   /* Crisp Slate Light Gray background block */
+  --color-on-secondary-container: #1e293b;
+
+  --color-tertiary: #f97316;              /* Vibrant Orange accent block */
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #ffedd5;
+  --color-on-tertiary-container: #7c2d12;
+
+  --color-background: #f8fafc;           /* Clean Slate Off-White Canvas background */
+  --color-on-background: #0f172a;         /* High contrast slate text */
+
+  --color-surface: #ffffff;               /* Clean Pure White Core Card */
+  --color-surface-dim: #f1f5f9;
+  --color-surface-bright: #ffffff;
+  --color-on-surface: #0f172a;
+  --color-on-surface-variant: #334155;
+
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f8fafc;
+  --color-surface-container: #f1f5f9;
+  --color-surface-container-high: #e2e8f0;
+  --color-surface-container-highest: #cbd5e1;
+
+  --color-outline: #cbd5e1;               /* Soft slate border edges */
+  --color-outline-variant: #e2e8f0;
+
+  --color-error: #dc2626;
+  --color-on-error: #ffffff;
+  --color-error-container: #fee2e2;
+  --color-on-error-container: #991b1b;
+}
+
+/* Custom micro-animations */
+@layer utilities {
+  .animate-pulse-subtle {
+    animation: pulse-subtle 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+}
+
+@keyframes pulse-subtle {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: .8;
+    transform: scale(1.04);
+  }
+}
+
+/* Custom Scrollbars */
+textarea::-webkit-scrollbar,
+div::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+textarea::-webkit-scrollbar-track,
+div::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+textarea::-webkit-scrollbar-thumb,
+div::-webkit-scrollbar-thumb {
+  background-color: #c8c6c5;
+  border-radius: 20px;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-on-background);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}

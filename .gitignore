@@ -1,0 +1,21 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Laravel
+laravel-backend/vendor/
+laravel-backend/.env
+laravel-backend/storage/logs/
+laravel-backend/storage/framework/cache/
+laravel-backend/storage/framework/sessions/
+laravel-backend/storage/framework/views/
+laravel-backend/bootstrap/cache/
+
+# Frontend build output
+frontend/dist/
+frontend/node_modules/
