@@ -1,21 +1,20 @@
+# Source code (private — not included in showcase repo)
+frontend/
+laravel-backend/
 node_modules/
 build/
 dist/
 coverage/
+
+# Config & source files
+server.ts
+db.ts
+vite.config.ts
+tsconfig.json
+package.json
+package-lock.json
+metadata.json
+
+# OS files
 .DS_Store
 *.log
-
-!.env.example
-
-# Laravel
-laravel-backend/vendor/
-laravel-backend/.env
-laravel-backend/storage/logs/
-laravel-backend/storage/framework/cache/
-laravel-backend/storage/framework/sessions/
-laravel-backend/storage/framework/views/
-laravel-backend/bootstrap/cache/
-
-# Frontend build output
-frontend/dist/
-frontend/node_modules/
